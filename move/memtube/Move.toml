@@ -1,0 +1,13 @@
+[package]
+name = "memtube"
+version = "0.0.1"
+edition = "2024.beta"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+memtube = "0x419ae89db372bd7cd2b168ac9b92dff82c0fe302e365c3c317046d65567d7a4c"
+
+[package.metadata]
+published-at = "0x419ae89db372bd7cd2b168ac9b92dff82c0fe302e365c3c317046d65567d7a4c"
